@@ -1,5 +1,5 @@
 {
-    "version": "0.15.0",
+    "version": "0.16.0",
     "description": "Project management for human + agent teams",
     "homepage": "https://multica.ai",
     "license": {
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/multica-ai/multica/releases/download/v0.15.0/multica-desktop-0.15.0-windows-x64.exe#/dl.7z",
-            "hash": "sha512:82aaced208575e6362a23d61d77d8b58e8081077876fa85e99a4d12e031dc62dd17140018fcfbe4438fafdb703dda7ef6e69e6c1411859778a1fa6f0a459a9b9",
+            "url": "https://github.com/multica-ai/multica/releases/download/v0.16.0/multica-desktop-0.16.0-windows-x64.exe#/dl.7z",
+            "hash": "sha512:5d8fad77d0530ecf0bcdb1246fc001d6774171262624c40c2fea18335338d740c372a477a89ee5977fddb342e36045644f545bac46bf058e2ac078e0d04c6e54",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\" -Recurse"
             ]
         },
         "arm64": {
-            "url": "https://github.com/multica-ai/multica/releases/download/v0.15.0/multica-desktop-0.15.0-windows-arm64.exe#/dl.7z",
-            "hash": "sha512:06ecc8be6843985e58a8935892069c68885c172b9a8b0b84c6280b7e9cf4d1567fa4f5bfa8ab90529e76c793b96b11658d791ef12ba7d3954dbe8e420b7ed1a1",
+            "url": "https://github.com/multica-ai/multica/releases/download/v0.16.0/multica-desktop-0.16.0-windows-arm64.exe#/dl.7z",
+            "hash": "sha512:175b2771f6894fb211e9b7949e8e90f1803de830961bd9144c9c8baa7b8880915349c21b9463d1c5919425231d8663dd627abbf9103ee12ec9df0812fc60b2db",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\" -Recurse"
