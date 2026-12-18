@@ -1,12 +1,12 @@
 {
-    "version": "3.6.6",
+    "version": "3.6.8",
     "description": "Manage and use Alibaba Cloud resources.",
     "homepage": "https://help.aliyun.com/zh/cli/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.6/aliyun-cli-windows-3.6.6-amd64.zip",
-            "hash": "d321bfa64faa2ba9077ea52479fbe6161538f7795dd834a50bdaeee969831900"
+            "url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.8/aliyun-cli-windows-3.6.8-amd64.zip",
+            "hash": "f4dbbcb0cf246b96f1bf6a9bfb83489f492a8b1d3c1a2bc54dde2d0e3c3b8288"
         }
     },
     "bin": "aliyun.exe",
