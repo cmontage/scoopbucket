@@ -1,5 +1,5 @@
 {
-    "version": "159.0.4402.55",
+    "version": "159.0.4402.72",
     "description": "Close the loop on your developer cycle by automating testing of your website in Microsoft Edge (Chromium).",
     "homepage": "https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver",
     "license": {
@@ -9,16 +9,16 @@
     "notes": "For legacy (EdgeHTML) version, see 'versions/edgedriver-legacy'.",
     "architecture": {
         "64bit": {
-            "url": "https://msedgedriver.microsoft.com/159.0.4402.55/edgedriver_win64.zip",
-            "hash": "5173e3448cfc32375355c1f5f7469ca54098eb3a12fd3258897c27c5f4d59e36"
+            "url": "https://msedgedriver.microsoft.com/159.0.4402.72/edgedriver_win64.zip",
+            "hash": "4e9a4be8ea9aa455c3558bba8c9cf436d1b5ce72a01747d542b9671c6ab5a54b"
         },
         "32bit": {
-            "url": "https://msedgedriver.microsoft.com/159.0.4402.55/edgedriver_win32.zip",
-            "hash": "9054e70b1a7e68abf554910b82565a3578c96f80cb795824ceeaf522f2de0c3a"
+            "url": "https://msedgedriver.microsoft.com/159.0.4402.72/edgedriver_win32.zip",
+            "hash": "bd12774ac4bc781d74a7750d07c13d777bde72cd7bbff72b3ee8e8cf656ca80c"
         },
         "arm64": {
-            "url": "https://msedgedriver.microsoft.com/159.0.4402.55/edgedriver_arm64.zip",
-            "hash": "24ba556f4b687fed148054bc6ae053eb58e2233c1c793195ddc5ea63603e5d09"
+            "url": "https://msedgedriver.microsoft.com/159.0.4402.72/edgedriver_arm64.zip",
+            "hash": "5d577113791d10e74c72f951972e1899164cefb0afab8a089a4c625a2a580993"
         }
     },
     "bin": "msedgedriver.exe",
