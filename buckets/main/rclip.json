@@ -1,17 +1,17 @@
 {
-    "version": "5.1.2",
+    "version": "5.1.5",
     "description": "grep for images – local, offline image search for the terminal",
     "homepage": "https://github.com/yurijmikhalevich/rclip",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yurijmikhalevich/rclip/releases/download/v5.1.2/rclip-x86_64-pc-windows-msvc.zip",
-            "hash": "ee05c8eacaffd4d5d55e1f5554d9e2ec440263c2d5a37de74e51507f2ac51581",
+            "url": "https://github.com/yurijmikhalevich/rclip/releases/download/v5.1.5/rclip-x86_64-pc-windows-msvc.zip",
+            "hash": "024ca24a6d84578cc6121bf520e2f7a5ec39e31cb3e68b6a98574909aa96d1a4",
             "extract_dir": "rclip-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/yurijmikhalevich/rclip/releases/download/v5.1.2/rclip-aarch64-pc-windows-msvc.zip",
-            "hash": "aaa528dc25c2b8d52b1515d317b403048defed06b144623971f1b9090d6f0cb7",
+            "url": "https://github.com/yurijmikhalevich/rclip/releases/download/v5.1.5/rclip-aarch64-pc-windows-msvc.zip",
+            "hash": "1bbf243f09f9a4aad364d256d8ff636e803790db9cf8bcc13fa6b52d1bf21830",
             "extract_dir": "rclip-aarch64-pc-windows-msvc"
         }
     },
